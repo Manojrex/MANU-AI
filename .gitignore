@@ -1,0 +1,10 @@
+node_modules/
+dist/
+stage/
+remove.nsh
+*.exe
+*.sqlite*
+*.env*
+*.log
+*.pem
+*.key
